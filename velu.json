@@ -23,11 +23,6 @@
         "anchor": "Documentation",
         "icon": "book-open",
         "href": "https://veludocs.com"
-      },
-      {
-        "anchor": "Community",
-        "icon": "users",
-        "href": "https://veludocs.com/community"
       }
     ],
     "tabs": [
